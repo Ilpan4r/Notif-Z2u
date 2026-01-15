@@ -7,10 +7,10 @@ from email.header import decode_header
 from bs4 import BeautifulSoup
 
 IMAP_SERVER = os.getenv("IMAP_SERVER", "imap.gmail.com")
-EMAIL_USER = os.getenv("EMAIL_USER")
-EMAIL_PASS = os.getenv("EMAIL_PASS")  # App Password Gmail (disarankan)
-BOT_TOKEN = os.getenv("BOT_TOKEN")
-CHAT_ID = os.getenv("CHAT_ID")
+EMAIL_USER = os.getenv("irpanscnd@gmail.com")
+EMAIL_PASS = os.getenv("syfg isna uplf krvs ")  # App Password Gmail (disarankan)
+BOT_TOKEN = os.getenv("8444813501:AAHfsLSc_jQSDYs7odyGekCNXooB_-XgvTc")
+CHAT_ID = os.getenv("8317310352")
 
 # contoh filter kamu
 FROM_FILTER = os.getenv("FROM_FILTER", "supports@supports.z2u.com")
